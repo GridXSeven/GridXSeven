@@ -2,7 +2,7 @@
 
 I design mobile apps that hold up at 100,000 users a day. In more than 8 years in IT, I have designed the platform behind 30+ branded betting apps, built a game engine used in 60+ published apps, and trained a neural network that moves a cursor by thought.
 
-**[Portfolio](https://gridxseven.github.io)** | **[LinkedIn](https://www.linkedin.com/in/oleh-davydenko-02bb0b192/)** | **[Maybe Now on the App Store](https://apps.apple.com/us/app/maybe-now/id6761648527)**
+**[Portfolio](https://gridxseven.github.io)** | **[LinkedIn](https://www.linkedin.com/in/oleh-davydenko-02bb0b192/)** | **[Stack Overflow](https://stackoverflow.com/users/16391587)** | **[Maybe Now on the App Store](https://apps.apple.com/us/app/maybe-now/id6761648527)**
 
 | Project | What I did |
 |---|---|
