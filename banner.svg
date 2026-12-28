@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-label="Oleh Davydenko, senior Flutter developer">
+<defs><symbol id="map" viewBox="0 0 200 410">
+<rect width="200" height="410" rx="30" fill="#02191d"/><rect x="7" y="7" width="186" height="396" rx="24" fill="#dfeedd"/>
+<path d="M7 210Q70 180 100 230T193 250V300H7z" fill="#a9d8f0"/><g stroke="#fff" fill="none"><path d="M7 110L193 70M60 8L84 300M150 8L128 300M7 170L193 190" stroke-width="9"/></g>
+<rect x="70" y="16" width="60" height="12" rx="6" fill="#02191d"/>
+<g id="pin"><path d="M70 140c-14-20-18-26-18-35a18 18 0 0 1 36 0c0 9-4 15-18 35z" fill="#e2664f"/><circle cx="70" cy="105" r="7" fill="#fff"/></g><use href="#pin" x="72" y="-34"/><use href="#pin" x="58" y="62"/>
+<path d="M7 296h186v83a24 24 0 0 1-24 24H31a24 24 0 0 1-24-24z" fill="#fff"/><circle cx="40" cy="326" r="15" fill="#ffd9a0"/><rect x="66" y="315" width="76" height="8" rx="4" fill="#0b3a42"/><rect x="66" y="330" width="50" height="7" rx="3" fill="#9dbcbf"/><rect x="20" y="354" width="160" height="32" rx="16" fill="#1f8a70"/>
+</symbol><symbol id="pets" viewBox="0 0 200 410">
+<rect width="200" height="410" rx="30" fill="#02191d"/><rect x="7" y="7" width="186" height="396" rx="24" fill="#fff"/><rect x="70" y="16" width="60" height="12" rx="6" fill="#02191d"/>
+<circle cx="36" cy="58" r="15" fill="#ffd9a0" stroke="#ff8a75" stroke-width="3"/><circle cx="79" cy="58" r="15" fill="#a9d8f0" stroke="#ff8a75" stroke-width="3"/><circle cx="122" cy="58" r="15" fill="#cde8c9" stroke="#ff8a75" stroke-width="3"/><circle cx="165" cy="58" r="15" fill="#d8ecec"/>
+<rect x="7" y="88" width="186" height="190" fill="#ffc98a"/><path d="M7 240q90-34 186 0v38H7z" fill="#e89f5b"/>
+<path d="M58 134q-24 6-20 50q14 4 24-16zM142 134q24 6 20 50q-14 4-24-16z" fill="#6d3f27"/><path d="M54 170a46 46 0 0 1 92 0q0 62-46 62t-46-62z" fill="#a8683f"/><ellipse cx="100" cy="200" rx="25" ry="22" fill="#f6e3cf"/><circle cx="82" cy="170" r="6" fill="#2a1710"/><circle cx="118" cy="170" r="6" fill="#2a1710"/><ellipse cx="100" cy="190" rx="9" ry="6" fill="#2a1710"/><path d="M100 196v8m-9 2q9 7 18 0" stroke="#2a1710" stroke-width="2.5" fill="none"/>
+<path d="M32 312l-10-10a7 7 0 0 1 10-9 7 7 0 0 1 10 9z" fill="#e2664f"/><rect x="54" y="296" width="60" height="9" rx="4" fill="#0b3a42"/><rect x="20" y="326" width="150" height="7" rx="3" fill="#c4d9da"/><rect x="20" y="340" width="110" height="7" rx="3" fill="#c4d9da"/><circle cx="100" cy="376" r="15" fill="#ff8a75"/><path d="M100 369v14m-7-7h14" stroke="#fff" stroke-width="3"/>
+</symbol><symbol id="odds" viewBox="0 0 200 410">
+<rect width="200" height="410" rx="30" fill="#02191d"/><rect x="7" y="7" width="186" height="396" rx="24" fill="#f3fbfb"/>
+<path d="M7 31a24 24 0 0 1 24-24h138a24 24 0 0 1 24 24v91H7z" fill="#1f8a70"/>
+<circle cx="100" cy="122" r="34" fill="none" stroke="#8fd3bf" stroke-width="3"/><path d="M7 120h186" stroke="#8fd3bf" stroke-width="3"/><rect x="7" y="122" width="186" height="50" fill="#f3fbfb"/>
+<rect x="70" y="16" width="60" height="12" rx="6" fill="#02191d"/>
+<text x="100" y="78" text-anchor="middle" font-family="Familjen Grotesk,sans-serif" font-weight="700" font-size="34" fill="#fff">2 : 1</text>
+<g font-family="Figtree,sans-serif" font-weight="600" font-size="13" text-anchor="middle" fill="#072b32">
+<g id="oddrow"><rect x="20" y="138" width="90" height="8" rx="4" fill="#9dbcbf"/><rect x="20" y="156" width="48" height="34" rx="8" fill="#d8ecec"/><rect x="76" y="156" width="48" height="34" rx="8" fill="#d8ecec"/><rect x="132" y="156" width="48" height="34" rx="8" fill="#ff8a75"/><text x="44" y="178">1.85</text><text x="100" y="178">3.40</text><text x="156" y="178">4.10</text></g>
+<use href="#oddrow" y="72"/><use href="#oddrow" y="144"/></g>
+<rect x="20" y="352" width="160" height="34" rx="17" fill="#0b3a42"/>
+</symbol><clipPath id="c"><rect width="1200" height="380" rx="24"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="380" fill="#072b32"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><text x="64" y="152" font-size="68" font-weight="700" fill="#eefafa">Oleh Davydenko</text>
+<text x="66" y="208" font-size="30" fill="#b3d6d8">Senior Flutter developer<tspan x="66" dy="40">Valencia, Spain</tspan></text></g>
+<rect x="66" y="284" width="96" height="8" rx="4" fill="#ff8a75"/>
+<use href="#map" x="670" y="96" width="200" height="410" transform="rotate(-9 770 300)"/>
+<use href="#pets" x="960" y="96" width="200" height="410" transform="rotate(9 1060 300)"/>
+<use href="#odds" x="805" y="36" width="220" height="451"/></g></svg>
